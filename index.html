@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inmobiliaria Alcala</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- VIDEO DE FONDO -->
+  <video autoplay muted loop playsinline class="video-fondo">
+    <source src="vid/FAMILIA 2.mp4" type="video/mp4" />
+    Tu navegador no soporta video HTML5.
+  </video>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="logo">Inmobiliaria Alcala</div>
+    <img src="img/1.jpeg" alt="Logo" class="imagen-inmueble" />
+    <nav>
+      <ul class="nav-links">
+        <li><a href="consigna.html" class="btn">Consigna tu propiedad</a></li>
+        <li><a href="https://zonaclientes.softinm.com/alcala/login" class="btn">Soy cliente</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- Botón para abrir -->
+<button id="btn-contacto" class="btn-contacto">Contacto</button>
+<button id="btn-avaluos" class="btn-avaluos">Avalúos</button>
+
+<div class="popup2" id="popup-contacto">
+  <div class="popup-content2">
+    <span class="close-btn2" id="cerrar-popup2">&times;</span>
+
+    <div class="columnas-guias">
+      <div class="columna">
+        <h3>¿Quienes Somos?</h3>
+        <ul>
+          <li>📲Teléfono : 448-24-88 </li>
+          <li>📲Celular : 300-412-82-20 </li>
+          <li>📍Dirección : CL 37 Sur # 45A- 14 Envigado </li>
+          <li>📨inmobiliairiaalcala@inmobiliariaalcala.co</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="popup3" id="popup-avaluos">
+  <div class="popup-content3">
+    <span class="close-btn3" id="cerrar-popup3">&times;</span>
+
+    <div class="columnas-guias">
+      <div class="columna">
+        <h3>¿Quienes Somos?</h3>
+        <ul>
+          <li>📲Teléfono : 448-24-88 </li>
+          <li>📲Celular : 300-412-82-20 </li>
+          <li>📍Dirección : CL 37 Sur # 45A- 14 Envigado </li>
+          <li>📨inmobiliairiaalcala@inmobiliariaalcala.co</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <h1>Tu nuevo hogar te espera</h1>
+      <a href="arriendos.html" class="btn">Ver arriendos</a>
+      <a href="ventas.html" class="btn">Ver ventas</a>
+      <a href="reformas.html" class="btn">Reformas</a>
+      <a href="mudanza.html" class="btn">Mudanza</a>
+      <a href="noticias.html" class="btn">Noticias</a>
+      <a href="nosotros.html" class="btn">Nosotros</a>
+
+      <input type="text" id="busqueda" placeholder="Buscar por código o característica" />
+      <button class="lupa"><img src="img/lupa.png" alt="Lupa"></button>
+
+      <div id="mensaje">Destacados para ti</div>
+      <div class="contenedor" id="prop-list"></div>
+    </section>
+
+    <!-- GUÍAS -->
+    <section id="guias" class="guias">
+      <h2>Guías para vivir mejor</h2>
+      <div class="botones">
+        <button class="btn" onclick="mostrarGuia('propietario')">Propietario</button>
+        <button class="btn" onclick="mostrarGuia('inquilino')">Inquilino</button>
+      </div>
+      <div id="contenido-guia" class="contenido">
+        <p>Selecciona una guía para empezar.</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="testimonios">
+      <h2>Lo que opinan nuestros clientes</h2>
+      <div class="videos-testimonios">
+        <video controls poster="img/cliente1.jpg">
+          <source src="videos/testimonio1.mp4" type="video/mp4">
+          Tu navegador no soporta video HTML5.
+        </video>
+        <video controls poster="img/cliente2.jpg">
+          <source src="videos/testimonio2.mp4" type="video/mp4">
+          Tu navegador no soporta video HTML5.
+        </video>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="nosotros">
+      <h2>Información de interés</h2>
+      <p>Somos una inmobiliaria con amplia experiencia en el sector...</p>
+      <div class="imagenes-nosotros">
+        <img src="img/1.jpeg" alt="Interés 1" class="imagen-nosotros">
+        <img src="img/1.jpeg" alt="Interés 2" class="imagen-nosotros">
+        <img src="img/1.jpeg" alt="Interés 3" class="imagen-nosotros">
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <h2>Contáctanos</h2>
+      <form id="form-contacto">
+        <input type="text" placeholder="Nombre completo" required />
+        <input type="email" placeholder="Correo electrónico" required />
+        <textarea placeholder="Tu mensaje..." required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Espaciador -->
+    <div style="height: 300px;"></div>
+
+  </main>
+
+<!-- Botón flotante del chat -->
+<button class="chat-btn" onclick="toggleChat()">
+  <img src="img/chat-virtual.png" alt="Chat Virtual">
+</button>
+
+<!-- Caja del chat -->
+<div class="chat-box" id="chatBox">
+  <div class="chat-header">
+    <span>Chat en vivo</span>
+    <span class="close-chat" onclick="toggleChat()">✖</span>
+  </div>
+  <div class="chat-body">
+    <p>Hola 👋, ¿cómo podemos ayudarte?</p>
+  </div>
+</div>
+
+  <a href="https://wa.me/573004128220" class="whatsapp" target="_blank">
+    <img src="img/logo whatsapp.png" alt="WhatsApp" />
+  </a>
+
+  <a href="https://www.avalpaycenter.com/">
+    <img src="img/logo pse 1.png" alt="PSE" class="pse">
+  </a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer-inmobiliaria">
+    <div class="footer-contenedor">
+      <div class="footer-logo">
+        <img src="img/1.jpeg" alt="Logo Inmobiliaria Alcala" />
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>Calle 37 Sur # 45A‑14<br>Envigado, Antioquia, Colombia</p>
+        <p>Teléfono: 448‑2488</p>
+        <p>Celular: 300 412 8220</p>
+        <p>Email: inmobiliariaalcala@inmobiliariaalcala.co</p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces de interés</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#consigne">Consigne</a></li>
+          <li><a href="#mudanza">Mudanza</a></li>
+          <li><a href="#reformas">Reformas</a></li>
+          <li><a href="#avaluos">Avalúos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Zonas que cubrimos</h4>
+        <p>Envigado, Medellín, Amagá, Sabaneta, La Ceja…</p>
+      </div>
+    </div>
+    <div class="footer-credits">
+      <p>WebDev® | Todos los derechos reservados | Matrículas: MA018/22 (Medellín), MA8431 (Envigado)</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="scripts.js" defer></script>
+
+
+</body>
+</html>
+
